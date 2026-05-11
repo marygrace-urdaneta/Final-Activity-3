@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+
+  background-image: url("school_image_background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  width: 350px;
+  margin: auto;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(10px);
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+
+  margin-top: 5px;
+  margin-bottom: 18px;
+
+  border: none;
+  border-radius: 10px;
+
+  outline: none;
+
+  box-sizing: border-box;
+}
+
+.radio-group,
+.checkbox-group {
+  margin-bottom: 20px;
+}
+
+.radio-group input,
+.checkbox-group input {
+  width: auto;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  background: #ffffff;
+  color: black;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background: #dcdcdc;
+  transform: scale(1.02);
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+.error-box {
+  background: rgba(255, 0, 0, 0.15);
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  margin-bottom: 20px;
+
+  color: white;
+}
+
+.back-btn {
+  display: inline-block;
+
+  margin-top: 20px;
+  padding: 12px 20px;
+
+  background: white;
+  color: black;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #dcdcdc;
+
+  transform: scale(1.05);
+}
